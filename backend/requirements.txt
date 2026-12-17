@@ -1,0 +1,5 @@
+# Python dependencies for the FastAPI + Gemini REST backend
+fastapi==0.115.0
+uvicorn==0.32.1
+python-dotenv==1.0.1
+requests==2.34.2
